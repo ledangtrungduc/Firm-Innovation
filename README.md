@@ -1,8 +1,15 @@
 # Fossil Fuel Policies and Firm Innovations: Evidence from a Developing Countries Database
 
-**Presented at:** The 10th International Conference on Sustainable Urban Development (ICSUD), October 03, 2024  
+**Presented at:** The 10th International Conference on Sustainable Urban Development (ICSUD), October 03, 2024
 **Authors:** Dr. Le Van Ha - Supervisor, Le Dang Trung Duc - Speaker/Author, Nguyen Quoc Minh - Co-Author
+**Institution:** Vietnamese-German University (VGU) - Global Finance and Economics (GFE)
+**Conference Info 1:** [ICSUD General Information](https://sud.vgu.edu.vn/elementor-1310/) 
+**Conference Info 2:** [ICSUD General Information](https://www.facebook.com/vgu.sud/posts/pfbid0Hi3PEZCyU9Um4nrdUzMTdmf8BY8dX369iVRZfjZjfTfYYj1dc7rVqM2bBhpjzf9dl) 
+*(Note: The detailed speaker schedule page is no longer maintained by the organizers, but the presentation slides and related materials are available in this repository).*
 
+---
+
+### 📌 Abstract & Motivation
 **Institution:** Vietnamese-German University (VGU) - Global Finance and Economics (GFE)  
 
 ---
