@@ -7,11 +7,12 @@
 **Institution:** Vietnamese-German University (VGU) - Global Finance and Economics (GFE)
 
 **Conference Evidence & Media:**
-[ICSUD General Information](https://sud.vgu.edu.vn/elementor-1310/) 
 
-[ICSUD General Information](https://www.facebook.com/vgu.sud/posts/pfbid0Hi3PEZCyU9Um4nrdUzMTdmf8BY8dX369iVRZfjZjfTfYYj1dc7rVqM2bBhpjzf9dl) 
+* [ICSUD General Information (Website)](https://sud.vgu.edu.vn/elementor-1310/) 
 
-[ICSUD General Information](https://www.facebook.com/GFE.VGU.VN/posts/pfbid02KoGGgJ4eXXgQwR26cxv3AC5XKwJ4ZDLCAVss355wsmgSx9Dyfik619mYjvTYVck4l)
+* [ICSUD Event Announcement (Facebook Post)](https://www.facebook.com/vgu.sud/posts/pfbid0Hi3PEZCyU9Um4nrdUzMTdmf8BY8dX369iVRZfjZjfTfYYj1dc7rVqM2bBhpjzf9dl) 
+
+* [ICSUD Event Announcement (Facebook Post)](https://www.facebook.com/GFE.VGU.VN/posts/pfbid02KoGGgJ4eXXgQwR26cxv3AC5XKwJ4ZDLCAVss355wsmgSx9Dyfik619mYjvTYVck4l)
 
 
 *(Note: The detailed speaker schedule page is no longer maintained by the organizers, but the presentation slides and related materials are available in this repository).*
