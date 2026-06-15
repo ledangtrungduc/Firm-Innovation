@@ -4,7 +4,10 @@
 **Authors:** Dr. Le Van Ha - Supervisor, Le Dang Trung Duc - Speaker/Author, Nguyen Quoc Minh - Co-Author
 **Institution:** Vietnamese-German University (VGU) - Global Finance and Economics (GFE)
 **Conference Info 1:** [ICSUD General Information](https://sud.vgu.edu.vn/elementor-1310/) 
+
 **Conference Info 2:** [ICSUD General Information](https://www.facebook.com/vgu.sud/posts/pfbid0Hi3PEZCyU9Um4nrdUzMTdmf8BY8dX369iVRZfjZjfTfYYj1dc7rVqM2bBhpjzf9dl) 
+
+**Conference Info 3:** [ICSUD General Information](https://www.facebook.com/GFE.VGU.VN/posts/pfbid02KoGGgJ4eXXgQwR26cxv3AC5XKwJ4ZDLCAVss355wsmgSx9Dyfik619mYjvTYVck4l)
 *(Note: The detailed speaker schedule page is no longer maintained by the organizers, but the presentation slides and related materials are available in this repository).*
 
 ---
